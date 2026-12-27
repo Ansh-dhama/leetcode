@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Graph Theory
 |  |
 | ------- |
+| [1192-critical-connections-in-a-network](https://github.com/Ansh-dhama/leetcode/tree/master/1192-critical-connections-in-a-network) |
 | [2065-maximum-path-quality-of-a-graph](https://github.com/Ansh-dhama/leetcode/tree/master/2065-maximum-path-quality-of-a-graph) |
 ## Math
 |  |
@@ -52,4 +53,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0025-reverse-nodes-in-k-group](https://github.com/Ansh-dhama/leetcode/tree/master/0025-reverse-nodes-in-k-group) |
+## Depth-First Search
+|  |
+| ------- |
+| [1192-critical-connections-in-a-network](https://github.com/Ansh-dhama/leetcode/tree/master/1192-critical-connections-in-a-network) |
+## Biconnected Component
+|  |
+| ------- |
+| [1192-critical-connections-in-a-network](https://github.com/Ansh-dhama/leetcode/tree/master/1192-critical-connections-in-a-network) |
+## Bridge (Graph)
+|  |
+| ------- |
+| [1192-critical-connections-in-a-network](https://github.com/Ansh-dhama/leetcode/tree/master/1192-critical-connections-in-a-network) |
 <!---LeetCode Topics End-->
