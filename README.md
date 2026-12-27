@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1192-critical-connections-in-a-network](https://github.com/Ansh-dhama/leetcode/tree/master/1192-critical-connections-in-a-network) |
 | [2065-maximum-path-quality-of-a-graph](https://github.com/Ansh-dhama/leetcode/tree/master/2065-maximum-path-quality-of-a-graph) |
+| [3123-find-edges-in-shortest-paths](https://github.com/Ansh-dhama/leetcode/tree/master/3123-find-edges-in-shortest-paths) |
 ## Math
 |  |
 | ------- |
@@ -57,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1192-critical-connections-in-a-network](https://github.com/Ansh-dhama/leetcode/tree/master/1192-critical-connections-in-a-network) |
+| [3123-find-edges-in-shortest-paths](https://github.com/Ansh-dhama/leetcode/tree/master/3123-find-edges-in-shortest-paths) |
 ## Biconnected Component
 |  |
 | ------- |
@@ -65,4 +67,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1192-critical-connections-in-a-network](https://github.com/Ansh-dhama/leetcode/tree/master/1192-critical-connections-in-a-network) |
+## Breadth-First Search
+|  |
+| ------- |
+| [3123-find-edges-in-shortest-paths](https://github.com/Ansh-dhama/leetcode/tree/master/3123-find-edges-in-shortest-paths) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [3123-find-edges-in-shortest-paths](https://github.com/Ansh-dhama/leetcode/tree/master/3123-find-edges-in-shortest-paths) |
+## Shortest Path
+|  |
+| ------- |
+| [3123-find-edges-in-shortest-paths](https://github.com/Ansh-dhama/leetcode/tree/master/3123-find-edges-in-shortest-paths) |
 <!---LeetCode Topics End-->
