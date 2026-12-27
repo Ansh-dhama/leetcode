@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/Ansh-dhama/leetcode/tree/master/0088-merge-sorted-array) |
 | [1478-allocate-mailboxes](https://github.com/Ansh-dhama/leetcode/tree/master/1478-allocate-mailboxes) |
 | [1575-count-all-possible-routes](https://github.com/Ansh-dhama/leetcode/tree/master/1575-count-all-possible-routes) |
+| [1932-merge-bsts-to-create-single-bst](https://github.com/Ansh-dhama/leetcode/tree/master/1932-merge-bsts-to-create-single-bst) |
 | [2065-maximum-path-quality-of-a-graph](https://github.com/Ansh-dhama/leetcode/tree/master/2065-maximum-path-quality-of-a-graph) |
 | [2218-maximum-value-of-k-coins-from-piles](https://github.com/Ansh-dhama/leetcode/tree/master/2218-maximum-value-of-k-coins-from-piles) |
 ## Two Pointers
@@ -58,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1192-critical-connections-in-a-network](https://github.com/Ansh-dhama/leetcode/tree/master/1192-critical-connections-in-a-network) |
+| [1932-merge-bsts-to-create-single-bst](https://github.com/Ansh-dhama/leetcode/tree/master/1932-merge-bsts-to-create-single-bst) |
 | [3123-find-edges-in-shortest-paths](https://github.com/Ansh-dhama/leetcode/tree/master/3123-find-edges-in-shortest-paths) |
 ## Biconnected Component
 |  |
@@ -79,4 +81,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3123-find-edges-in-shortest-paths](https://github.com/Ansh-dhama/leetcode/tree/master/3123-find-edges-in-shortest-paths) |
+## Hash Table
+|  |
+| ------- |
+| [1932-merge-bsts-to-create-single-bst](https://github.com/Ansh-dhama/leetcode/tree/master/1932-merge-bsts-to-create-single-bst) |
+## Tree
+|  |
+| ------- |
+| [1932-merge-bsts-to-create-single-bst](https://github.com/Ansh-dhama/leetcode/tree/master/1932-merge-bsts-to-create-single-bst) |
+## Binary Search Tree
+|  |
+| ------- |
+| [1932-merge-bsts-to-create-single-bst](https://github.com/Ansh-dhama/leetcode/tree/master/1932-merge-bsts-to-create-single-bst) |
+## Binary Tree
+|  |
+| ------- |
+| [1932-merge-bsts-to-create-single-bst](https://github.com/Ansh-dhama/leetcode/tree/master/1932-merge-bsts-to-create-single-bst) |
 <!---LeetCode Topics End-->
