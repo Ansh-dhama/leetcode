@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/Ansh-dhama/leetcode/tree/master/0088-merge-sorted-array) |
+| [1478-allocate-mailboxes](https://github.com/Ansh-dhama/leetcode/tree/master/1478-allocate-mailboxes) |
 | [1575-count-all-possible-routes](https://github.com/Ansh-dhama/leetcode/tree/master/1575-count-all-possible-routes) |
 | [2065-maximum-path-quality-of-a-graph](https://github.com/Ansh-dhama/leetcode/tree/master/2065-maximum-path-quality-of-a-graph) |
 | [2218-maximum-value-of-k-coins-from-piles](https://github.com/Ansh-dhama/leetcode/tree/master/2218-maximum-value-of-k-coins-from-piles) |
@@ -16,9 +17,11 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/Ansh-dhama/leetcode/tree/master/0088-merge-sorted-array) |
+| [1478-allocate-mailboxes](https://github.com/Ansh-dhama/leetcode/tree/master/1478-allocate-mailboxes) |
 ## Dynamic Programming
 |  |
 | ------- |
+| [1478-allocate-mailboxes](https://github.com/Ansh-dhama/leetcode/tree/master/1478-allocate-mailboxes) |
 | [1575-count-all-possible-routes](https://github.com/Ansh-dhama/leetcode/tree/master/1575-count-all-possible-routes) |
 | [2218-maximum-value-of-k-coins-from-piles](https://github.com/Ansh-dhama/leetcode/tree/master/2218-maximum-value-of-k-coins-from-piles) |
 ## Prefix Sum
@@ -37,4 +40,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2065-maximum-path-quality-of-a-graph](https://github.com/Ansh-dhama/leetcode/tree/master/2065-maximum-path-quality-of-a-graph) |
+## Math
+|  |
+| ------- |
+| [1478-allocate-mailboxes](https://github.com/Ansh-dhama/leetcode/tree/master/1478-allocate-mailboxes) |
 <!---LeetCode Topics End-->
